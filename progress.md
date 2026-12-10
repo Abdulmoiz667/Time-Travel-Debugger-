@@ -26,21 +26,19 @@ did func 2 (reading record from resolve.bin)
 9th october 
 did func 3(task 1)
 
-
-
-10 oct 2026
+10th october
 work on task 2
 split each line into words and save the values after each step
 
-11 oct 2026
+11th october
 work on task 3
 save the steps in session.tdbg
 make the client go back and forward
 
-12 oct 2026
+12th october
 test it on ubuntu
 check the value of k when i go back one step
 
-13 oct 2026
+13th october
 push server.cpp to github
 then check progress.md
